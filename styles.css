@@ -1,0 +1,520 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+body{
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: black;
+}
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 50px;
+    margin-left: 60px;
+    position: relative;
+    flex: 1;
+}
+.head{
+    position: absolute; 
+    top: 5px;
+    left: 195px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+aside{
+    position: relative;
+    flex: 1;
+    padding: 10px;
+    gap: 20px;
+    min-height: 100%;
+    margin-left: 110px;
+    background-color: rgba(66, 62, 66, 0.674);
+    border-radius: 2rem;
+    box-shadow: 1px 1px 1px 1px rgba(242, 238, 238, 0.5);
+}
+img{
+    border-radius: 25px;
+    position: absolute;
+    top: 40px;
+    left: 80px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    
+}
+h2{
+    text-align: center;
+    color: rgb(132, 135, 137);
+    margin-top: 240px;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+hr{
+    border: 1px solid grey;
+    margin-bottom: 50px;
+}
+#men{
+    display: none;
+}
+i{
+    color: black;
+    margin-left: 20px;
+    margin-bottom: 40px;
+}
+span{
+    margin-left: 20px;
+}
+a{
+    font-size: 21px;
+    margin-left: 30px;
+}
+div{
+    flex: 3;
+    position: relative;
+    background-color: rgba(66, 62, 66, 0.674);
+    padding: 20px;
+    padding-left: 20px;
+    margin-left: 20px;
+    margin-right: 120px;
+    border-radius: 2rem;
+    box-shadow: 1px 1px 1px 1px rgba(242, 238, 238, 0.5);
+}
+ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+     border: 1px solid grey;
+    border-top: 0;
+    border-bottom-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+}
+ul li{
+    color: aliceblue;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 15px;
+
+}
+ul li a{
+    text-decoration: none;
+    color: silver;
+}
+
+h1{
+    margin-top: 40px;
+    color: white;
+    font-size: 1.5rem;
+    font-family:Georgia, 'Times New Roman', Times, serif ;
+}
+.mee{
+    color: white;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    padding: 1rem;
+    border: 1px solid rgb(41, 39, 39);
+     box-shadow: 1px 1px 1px 1px rgba(242, 238, 238, 0.5);
+}
+.certi{
+    color: white;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 1rem;
+    width: 20rem;
+    border: 1px solid rgb(41, 39, 39);
+    box-shadow: 1px 1px 1px 1px rgba(242, 238, 238, 0.5);
+}
+h3{
+    color: white;
+    left: 20px;
+    font-size: 1.5rem;
+}
+h6{
+    color: white;
+    font-size: 1.3rem;
+    position: absolute;
+    top: 21rem;
+    left: 25rem;
+}
+.one{
+    color: white;
+    font-size: 1.2rem;
+    position: absolute;
+    top: 25rem;
+    left: 25rem;
+    border: 1px solid rgb(41, 39, 39);
+    box-shadow: 1px 1px 1px 1px rgba(242, 238, 238, 0.5);
+    padding: 1rem;
+    width: 26rem;
+}
+.one b{
+    color: rgb(211, 192, 82);
+    font-size: 1.2rem;
+    position: absolute;
+}
+.two{
+    color: white;
+    font-size: 1.2rem;
+    position: absolute;
+    top: 33rem;
+    left: 25rem;
+    border: 1px solid rgb(41, 39, 39);
+    box-shadow: 1px 1px 1px 1px rgba(242, 238, 238, 0.5);
+    padding: 1rem;
+    width: 26rem;
+}
+h5 b{
+    color: rgb(211, 192, 82);
+    font-size: 1.2rem;
+    position: absolute;
+    left: 0.1rem;
+    bottom: 4rem;
+}
+footer{
+    background: none;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+.edu{
+    color: white;
+    font-size: 1.2rem;
+    position: absolute;
+    top: 7rem;
+    left: 5rem;
+    border: 1px solid rgb(41, 39, 39);
+    box-shadow: 1px 1px 1px 1px rgba(242, 238, 238, 0.5);
+    padding: 1rem;
+    width: 40rem;
+}
+.edu-foot{
+    position: absolute;
+    bottom: 0;
+    width: 50rem;
+}
+
+input[type="email"]{
+    width: 80%;
+    padding: 15px;
+    border: 2px solid rgb(101, 93, 93);
+    background: none;
+    border-radius: 10px;
+}
+input[type="text"]{
+    width: 80%;
+    height: 10rem;
+    padding: 15px;
+    border: 2px solid rgb(101, 93, 93);
+    background: none;
+    border-radius: 10px;
+}
+input[type="text"]::placeholder{
+    position: absolute;
+    top: 0.5rem;
+}
+button{
+    padding: 10px;
+    text-align: center;
+    background-color: hsl(51, 80%, 49%);
+    color: black;
+    border: none;
+    height: 3rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+button:hover{
+    background: linear-gradient(to right, rgb(226, 201, 62),rgb(96, 94, 94));
+}
+.intern{
+    color: white;
+    position: absolute;
+    top: 7rem;
+    left: 5rem;
+    border: 1px solid rgb(41, 39, 39);
+    box-shadow: 1px 1px 1px 1px rgba(242, 238, 238, 0.5);
+    padding: 1rem;
+    width: 40rem;
+}
+.intern h3{
+    color: silver;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+.intern span{
+    position: absolute;
+    color: white;
+    font-size: 0.9rem;
+    right: 0;
+    margin-bottom: 10px;
+}
+.intern h4{
+    color: white;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 590px) {
+    body {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+    }
+    main {
+        margin: 10px;
+        margin-left: 0;
+        flex-direction: column;
+        align-items: center;
+    }
+    .head {
+        position: static;
+        padding: 5px;
+        flex-direction: column;
+        left: 0;
+        top: 0;
+    }
+    aside, div {
+        margin-left: 0;
+        margin-right: 0;
+        padding: 10px;
+        width: 100%;
+        min-width: unset;
+        border-radius: 1rem;
+    }
+    img {
+        position: static;
+        width: 40%;
+        max-width: 250px;
+        margin: 0 auto 20px auto;
+        display: block;
+        left: 0;
+        top: 0;
+    }
+    h2 {
+        margin-top: 20px;
+        font-size: 1.1rem;
+    }
+    ul {
+        flex-direction: row;
+        border-radius: 0 0 15px 15px;
+    }
+    h1, h3, h6, h5, h4 {
+        font-size: 1.1rem;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        left: 0;
+        top: 0;
+        position: static;
+    }
+    .mee, .certi,.one,.two, .edu, .intern{
+        position: static;
+        width: 100%;
+        margin: 10px 0;
+        padding: 0.5rem;
+        font-size: 1rem;
+    }
+    .intern span{
+        display: none;
+    }
+    b{
+        display: none;
+    }
+    .edu-foot {
+        position: static;
+        width: 90%;
+    }
+    input[type="email"], input[type="text"] {
+        width: 90%;
+        padding: 10px;
+        font-size: 1rem;
+    }
+    button {
+        width: 40%;
+        font-size: 1rem;
+        height: 2.5rem;
+    }
+    footer {
+        padding: 10px;
+        margin-top: 20px;
+        font-size: 0.9rem;
+    }
+}
+@media (min-width: 321px) and (max-width: 480px) {
+    body {
+        min-height: 100vh;
+        background-color: black;
+    }
+    main {
+        margin: 15px;
+        margin-left: 0;
+        flex-direction: column;
+        align-items: center;
+    }
+    .head {
+        position: static;
+        padding: 8px;
+        flex-direction: column;
+        left: 0;
+        top: 0;
+    }
+    aside, div {
+        margin-left: 0;
+        margin-right: 0;
+        padding: 12px;
+        width: 100%;
+        min-width: unset;
+        border-radius: 1rem;
+    }
+    img {
+        position: static;
+        width: 50%;
+        max-width: 220px;
+        margin: 0 auto 18px auto;
+        display: block;
+        left: 0;
+        top: 0;
+    }
+    h2 {
+        margin-top: 18px;
+        font-size: 1.2rem;
+    }
+    ul {
+        flex-direction: row;
+        border-radius: 0 0 12px 12px;
+    }
+    h1, h3, h6, h5, h4 {
+        font-size: 1.2rem;
+        margin-top: 8px;
+        margin-bottom: 8px;
+        left: 0;
+        top: 0;
+        position: static;
+    }
+    .mee, .certi, .one, .two, .edu, .intern {
+        position: static;
+        width: 100%;
+        margin: 8px 0;
+        padding: 0.5rem;
+        font-size: 1rem;
+    }
+    .intern span {
+        display: none;
+    }
+    b {
+        display: none;
+    }
+    .edu-foot {
+        position: static;
+        width: 95%;
+    }
+    input[type="email"], input[type="text"] {
+        width: 95%;
+        padding: 10px;
+        font-size: 1rem;
+    }
+    button {
+        width: 45%;
+        font-size: 1rem;
+        height: 2.5rem;
+    }
+    footer {
+        padding: 12px;
+        margin-top: 18px;
+        font-size: 1rem;
+    }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+    body {
+        min-height: 100vh;
+        background-color: black;
+    }
+    main {
+        margin: 25px;
+        margin-left: 0;
+        flex-direction: column;
+        align-items: center;
+        scroll-behavior: smooth;
+    }
+    .head {
+        position: static;
+        padding: 10px;
+        flex-direction: column;
+        left: 0;
+        top: 0;
+    }
+    aside, div {
+        margin-left: 1rem;
+        margin-right: 3rem;
+        margin-bottom: 2rem;
+        padding: 16px;
+        width: 100%;
+        min-width: unset;
+        border-radius: 1.5rem;
+    }
+    img {
+        position: static;
+        width: 40%;
+        max-width: 300px;
+        margin: 0 auto 22px auto;
+        display: block;
+        left: 0;
+        top: 0;
+    }
+    h2 {
+        margin-top: 25px;
+        font-size: 1.3rem;
+    }
+    ul {
+        flex-direction: row;
+        border-radius: 0 0 18px 18px;
+    }
+    h1, h3, h6, h5, h4 {
+        font-size: 1.3rem;
+        margin-top: 12px;
+        margin-bottom: 12px;
+        left: 0;
+        top: 0;
+        position: static;
+    }
+    .mee, .certi, .one, .two, .edu, .intern {
+        position: static;
+        width: 100%;
+        margin: 12px 0;
+        padding: 0.7rem;
+        font-size: 1.1rem;
+    }
+    .edu-foot {
+        position: static;
+        width: 98%;
+    }
+    input[type="email"], input[type="text"] {
+        width: 98%;
+        padding: 12px;
+        font-size: 1.1rem;
+    }
+    button {
+        width: 50%;
+        font-size: 1.1rem;
+        height: 2.7rem;
+    }
+    footer {
+        padding: 14px;
+        margin-top: 25px;
+        font-size: 1.05rem;
+    }
+}
+
+
+
